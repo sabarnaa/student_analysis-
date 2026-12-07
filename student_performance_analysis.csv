@@ -1,0 +1,31 @@
+Student_ID,Name,Gender,Maths,Science,English,Attendance,Total_Marks,Average_Marks,Performance
+101,Arun,Male,88,85,82,92,255,85.0,Good
+102,Priya,Female,92,94,90,98,276,92.0,Excellent
+103,Rahul,Male,76,78,80,85,234,78.0,Average
+104,Sneha,Female,95,91,94,96,280,93.33,Excellent
+105,Karthik,Male,67,70,72,72,209,69.67,Needs Improvement
+106,Divya,Female,84,88,86,91,258,86.0,Good
+107,Vikram,Male,73,75,77,80,225,75.0,Average
+108,Ananya,Female,98,96,93,99,287,95.67,Excellent
+109,Sanjay,Male,61,64,68,68,193,64.33,Needs Improvement
+110,Meera,Female,89,90,88,94,267,89.0,Good
+111,Ajay,Male,79,81,84,88,244,81.33,Good
+112,Kavya,Female,93,92,91,97,276,92.0,Excellent
+113,Rohit,Male,72,74,76,78,222,74.0,Needs Improvement
+114,Nisha,Female,85,87,89,90,261,87.0,Good
+115,Surya,Male,90,89,85,95,264,88.0,Good
+116,Aishwarya,Female,96,95,97,99,288,96.0,Excellent
+117,Hari,Male,64,68,70,70,202,67.33,Needs Improvement
+118,Keerthi,Female,87,85,83,87,255,85.0,Good
+119,Manoj,Male,75,77,79,82,231,77.0,Average
+120,Pooja,Female,91,93,92,96,276,92.0,Excellent
+121,Praveen,Male,69,72,74,75,215,71.67,Needs Improvement
+122,Lavanya,Female,94,96,95,98,285,95.0,Excellent
+123,Gokul,Male,82,84,87,89,253,84.33,Good
+124,Shalini,Female,78,80,81,84,239,79.67,Average
+125,Vijay,Male,86,88,90,93,264,88.0,Good
+126,Swetha,Female,97,98,96,100,291,97.0,Excellent
+127,Dinesh,Male,70,71,73,73,214,71.33,Needs Improvement
+128,Riya,Female,83,86,85,91,254,84.67,Good
+129,Bharath,Male,65,67,69,69,201,67.0,Needs Improvement
+130,Deepa,Female,88,90,91,95,269,89.67,Good
